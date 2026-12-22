@@ -58,7 +58,7 @@ html {
 }
 
 .enlaces-header a {
-   /* Seleccionamos todos los elementos 'a' que estén dentro de la clase '.enlases-header' */
+   /* Seleccionamos todos los elementos 'a' que estén dentro de la clase '.enlaces-header' */
    color: rgb(73, 69, 69);
    /* Establece un margen derecho de 20 píxeles entre los elementos a */
    text-decoration: none;
@@ -103,7 +103,7 @@ article img {
    padding-right: 500px;
    
 }
-#ambur{
+.primer-texto{
    padding-top: 150px;
 }
 .pollo-pizza{
@@ -115,4 +115,62 @@ article img {
 }
 main{
    margin-bottom: 100%;
+}
+
+/* Al ir a una sección, deja espacio para que la barra fija no tape el inicio */
+article {
+   scroll-margin-top: 90px;
+}
+
+/* Pantallas pequeñas (celulares y tabletas). */
+@media (max-width: 900px) {
+   .nav {
+      height: auto;
+      min-height: 80px;
+   }
+
+   .logo-menu {
+      margin-right: 10px;
+   }
+
+   .enlaces-header {
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      padding: 8px;
+   }
+
+   .enlaces-header a {
+      font-size: 16px;
+   }
+
+   .header {
+      margin-top: 130px;
+   }
+
+   .header>h1 {
+      font-size: 3rem;
+   }
+
+   .imagenes {
+      margin: 0 10px 10px;
+   }
+
+   article {
+      scroll-margin-top: 140px;
+   }
+
+   article img,
+   .pollo-pizza {
+      float: none;
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      margin: 20px auto;
+   }
+
+   .text,
+   .primer-texto {
+      padding: 0;
+   }
 }

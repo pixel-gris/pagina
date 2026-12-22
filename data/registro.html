@@ -1,33 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registro</title>
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="icon" href="../img/logo.png" tipe="image/png">
+    <link rel="icon" href="../img/logo.png" type="image/png">
 </head>
 <body>
     <header class="registro">
-        <h1 >Registro</h1>
-        <div class="enlases-header">
-            <input type="email" placeholder="Ingresa tu correo"> 
+        <h1>Registro</h1>
+        <!-- Solo es el diseño: los botones todavía no envían datos -->
+        <div class="opciones-registro">
+            <input type="email" placeholder="Ingresa tu correo" aria-label="Correo" autocomplete="email">
             <br>
-            <input type="password" placeholder="Ingresa tu contraseña"> 
+            <input type="password" placeholder="Ingresa tu contraseña" aria-label="Contraseña" autocomplete="new-password">
             <br>
-            <button>Log In</button>
+            <button type="button">Registrarse</button>
             <br>
-            <link rel="stylesheet" href="../css/style.css">
-            <link rel="icon" href="img/logo.png" tipe="image/png">
-            <button>Login with Facebook</button>
+            <button type="button">Continuar con Facebook</button>
             <br>
-            <button>Login with Google</button>
+            <button type="button">Continuar con Google</button>
             <br>
-            <button>Login with Twiter</button>
-            </div>
+            <button type="button">Continuar con Twitter</button>
+        </div>
+        <a href="../index.html">Volver al inicio</a>
     </header>
-
-    
 </body>
 </html>
